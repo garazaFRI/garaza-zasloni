@@ -1,0 +1,9 @@
+{
+  "urls": ["./default"],
+  "refresh": 30,
+  "present": 10,
+  "resize_to_fullscreen": true,
+  "fade_ms": 500,
+  "config_refresh": 20,
+  "reload_page": 600
+}
