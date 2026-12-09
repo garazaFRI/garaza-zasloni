@@ -22,9 +22,12 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/scripts/dirindex.py .
+      - run: |
+          mkdir _site
+          rsync -a --exclude=.git --exclude=.github --exclude=_site ./ _site/
+          python3 .github/scripts/dirindex.py _site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
