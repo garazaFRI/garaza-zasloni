@@ -1,5 +1,5 @@
 {
-  "urls": ["./default"],
+  "urls": ["./default/"],
   "refresh": 30,
   "present": 10,
   "resize_to_fullscreen": true,
